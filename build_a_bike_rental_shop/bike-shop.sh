@@ -4,8 +4,8 @@ PSQL="psql -X --username=freecodecamp --dbname=bikes --tuples-only -c"
 echo -e "\n~~~~~ Bike Rental Shop ~~~~~\n"
 
 MAIN_MENU() {
-  if [[ $1 ]];
-    then echo -e "\n$1";
+  if [[ $1 ]]; then
+    echo -e "\n$1";
   fi
 
   echo How may I help you?
@@ -38,8 +38,8 @@ RENT_MENU() {
     echo -e "\nWhich one would you like to rent?"
     read BIKE_ID_TO_RENT
     # if input is not a number
-    if [[ ! $BIKE_ID_TO_RENT =~ ^[0-9]+$ ]];
-      then
+    if [[ ! $BIKE_ID_TO_RENT =~ ^[0-9]+$ ]]
+    then
       # send to main menu
       MAIN_MENU "That is not a valid bike number."
     else
